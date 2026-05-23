@@ -13,10 +13,10 @@ export default function Footer() {
     }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
         <div style={{ width: 24, height: 24, border: '1px solid var(--accent)', display: 'flex', alignItems: 'center', justifyContent: 'center', transform: 'rotate(45deg)' }}>
-          <span style={{ transform: 'rotate(-45deg)', fontFamily: 'var(--font-display)', fontSize: 11, color: 'var(--accent)' }}>N</span>
+          <span style={{ transform: 'rotate(-45deg)', fontFamily: 'var(--font-display)', fontSize: 11, color: 'var(--accent)' }}>C</span>
         </div>
         <span style={{ fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--muted)', letterSpacing: '0.12em' }}>
-          © {year} NIROULA PRIVATE ENGINEERING CONSULTANCY
+          © {year} CIVIL ENGINEERING LLC
         </span>
       </div>
       <div style={{ display: 'flex', gap: '2rem' }}>

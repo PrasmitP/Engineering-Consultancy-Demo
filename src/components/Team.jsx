@@ -3,10 +3,10 @@ import { motion, useInView } from 'framer-motion'
 import { Link, Mail } from 'lucide-react'
 
 const team = [
-  { initials: 'RN', name: 'Rajesh Niroula', role: 'Principal Engineer, PE', specialty: 'Land Development & Transportation', exp: '15+ yrs', color: '#C8F04A', bg: '#1a1f0a' },
-  { initials: 'SN', name: 'Sunita Niroula', role: 'Structural Lead, PE', specialty: 'Bridges, Retaining Walls & Foundations', exp: '12+ yrs', color: '#38bdf8', bg: '#0a1520' },
-  { initials: 'AK', name: 'Arun Karki', role: 'Senior CAD Designer', specialty: 'AutoCAD Civil 3D, BIM & Grading', exp: '10+ yrs', color: '#818cf8', bg: '#11112a' },
-  { initials: 'PM', name: 'Priya Maharjan', role: 'Project Manager', specialty: 'Permitting, Schedules & Client Liaison', exp: '8+ yrs', color: '#fb923c', bg: '#1f1208' },
+  { initials: 'RH', name: 'Robert Harmon', role: 'Principal Engineer, PE', specialty: 'Land Development & Transportation', exp: '15+ yrs', color: '#C8F04A', bg: '#1a1f0a' },
+  { initials: 'SC', name: 'Sarah Chen', role: 'Structural Lead, PE', specialty: 'Bridges, Retaining Walls & Foundations', exp: '12+ yrs', color: '#38bdf8', bg: '#0a1520' },
+  { initials: 'DM', name: 'Derek Mitchell', role: 'Senior CAD Designer', specialty: 'AutoCAD Civil 3D, BIM & Grading', exp: '10+ yrs', color: '#818cf8', bg: '#11112a' },
+  { initials: 'LW', name: 'Laura Walsh', role: 'Project Manager', specialty: 'Permitting, Schedules & Client Liaison', exp: '8+ yrs', color: '#fb923c', bg: '#1f1208' },
 ]
 
 export default function Team() {

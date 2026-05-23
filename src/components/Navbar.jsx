@@ -1,8 +1,9 @@
 import { useState, useEffect } from 'react'
+import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
 
-const links = ['Services', 'Process', 'Projects', 'Team', 'Contact']
+const scrollLinks = ['Services', 'Process', 'Projects', 'Team', 'Contact']
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -36,35 +37,40 @@ export default function Navbar() {
         }}
       >
         {/* Logo */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
           <div style={{
             width: 32, height: 32,
             border: '1.5px solid var(--accent)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             transform: 'rotate(45deg)',
           }}>
-            <span style={{ transform: 'rotate(-45deg)', fontFamily: 'var(--font-display)', fontSize: 14, color: 'var(--accent)', letterSpacing: 0 }}>N</span>
+            <span style={{ transform: 'rotate(-45deg)', fontFamily: 'var(--font-display)', fontSize: 14, color: 'var(--accent)', letterSpacing: 0 }}>C</span>
           </div>
           <div>
-            <div style={{ fontFamily: 'var(--font-display)', fontSize: 18, letterSpacing: '0.05em', color: 'var(--white)', lineHeight: 1 }}>NIROULA</div>
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 9, color: 'var(--muted)', letterSpacing: '0.2em', lineHeight: 1 }}>ENGINEERING</div>
+            <div style={{ fontFamily: 'var(--font-display)', fontSize: 18, letterSpacing: '0.05em', color: 'var(--white)', lineHeight: 1 }}>CIVIL ENGINEERING</div>
+            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 9, color: 'var(--muted)', letterSpacing: '0.2em', lineHeight: 1 }}>LLC</div>
           </div>
-        </div>
+        </Link>
 
         {/* Desktop links */}
         <div style={{ display: 'flex', gap: '2rem', alignItems: 'center' }} className="desktop-nav">
-          {links.map(l => (
+          {scrollLinks.map(l => (
             <button key={l} onClick={() => scrollTo(l)}
-              style={{ background: 'none', border: 'none', color: 'var(--muted)', fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.15em', transition: 'color 0.2s' }}
+              style={{ background: 'none', border: 'none', color: 'var(--muted)', fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.15em', transition: 'color 0.2s', cursor: 'pointer' }}
               onMouseEnter={e => e.target.style.color = 'var(--accent)'}
               onMouseLeave={e => e.target.style.color = 'var(--muted)'}
             >{l.toUpperCase()}</button>
           ))}
+          <Link to="/careers"
+            style={{ background: 'none', border: 'none', color: 'var(--muted)', fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.15em', transition: 'color 0.2s', textDecoration: 'none' }}
+            onMouseEnter={e => e.target.style.color = 'var(--accent)'}
+            onMouseLeave={e => e.target.style.color = 'var(--muted)'}
+          >CAREERS</Link>
           <button onClick={() => scrollTo('Contact')} style={{
             background: 'var(--accent)', color: '#0a0a0a',
             border: 'none', padding: '8px 18px',
             fontFamily: 'var(--font-mono)', fontSize: 11, fontWeight: 500,
-            letterSpacing: '0.15em', transition: 'opacity 0.2s',
+            letterSpacing: '0.15em', transition: 'opacity 0.2s', cursor: 'pointer',
           }}
             onMouseEnter={e => e.target.style.opacity = '0.85'}
             onMouseLeave={e => e.target.style.opacity = '1'}
@@ -72,7 +78,7 @@ export default function Navbar() {
         </div>
 
         {/* Hamburger */}
-        <button onClick={() => setOpen(!open)} style={{ background: 'none', border: 'none', color: 'var(--white)', display: 'none' }} className="hamburger">
+        <button onClick={() => setOpen(!open)} style={{ background: 'none', border: 'none', color: 'var(--white)', display: 'none', cursor: 'pointer' }} className="hamburger">
           {open ? <X size={22} /> : <Menu size={22} />}
         </button>
       </motion.nav>
@@ -91,11 +97,14 @@ export default function Navbar() {
               padding: '1.5rem 2rem', display: 'flex', flexDirection: 'column', gap: '1.5rem',
             }}
           >
-            {links.map(l => (
+            {scrollLinks.map(l => (
               <button key={l} onClick={() => scrollTo(l)}
-                style={{ background: 'none', border: 'none', color: 'var(--white)', fontFamily: 'var(--font-mono)', fontSize: 13, letterSpacing: '0.15em', textAlign: 'left' }}
+                style={{ background: 'none', border: 'none', color: 'var(--white)', fontFamily: 'var(--font-mono)', fontSize: 13, letterSpacing: '0.15em', textAlign: 'left', cursor: 'pointer' }}
               >{l.toUpperCase()}</button>
             ))}
+            <Link to="/careers" onClick={() => setOpen(false)}
+              style={{ color: 'var(--white)', fontFamily: 'var(--font-mono)', fontSize: 13, letterSpacing: '0.15em', textDecoration: 'none' }}
+            >CAREERS</Link>
           </motion.div>
         )}
       </AnimatePresence>

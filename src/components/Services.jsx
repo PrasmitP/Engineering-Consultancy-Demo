@@ -61,7 +61,7 @@ export default function Services() {
                   position: 'relative',
                   overflow: 'hidden',
                   transition: 'background 0.3s',
-                  cursor: 'default',
+                  cursor: 'auto',
                 }}
                 onMouseEnter={e => e.currentTarget.style.background = 'var(--accent-dim2)'}
                 onMouseLeave={e => e.currentTarget.style.background = 'transparent'}

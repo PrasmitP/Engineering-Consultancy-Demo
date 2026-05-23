@@ -32,10 +32,10 @@ export default function Hero() {
       {/* Top-right corner decoration */}
       <div style={{ position: 'absolute', top: '80px', right: '2rem', zIndex: 1, textAlign: 'right' }}>
         <motion.div {...fadeUp(0.3)} style={{ fontFamily: 'var(--font-mono)', fontSize: 10, color: 'var(--muted)', letterSpacing: '0.2em', lineHeight: 2 }}>
-          <div>EST. 2009</div>
+          <div>EST. 2012</div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 4, justifyContent: 'flex-end' }}>
             <MapPin size={10} />
-            <span>KATHMANDU, NEPAL</span>
+            <span>DALLAS, TEXAS</span>
           </div>
           <div style={{ width: 40, height: 1, background: 'var(--line-bright)', marginLeft: 'auto', marginTop: 8 }} />
         </motion.div>
@@ -48,7 +48,7 @@ export default function Hero() {
         <motion.div {...fadeUp(0.1)} style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: '1.5rem' }}>
           <div style={{ width: 32, height: 1, background: 'var(--accent)' }} />
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--accent)', letterSpacing: '0.2em' }}>
-            CIVIL ENGINEERING CONSULTANCY
+            FULL-SERVICE CIVIL ENGINEERING
           </span>
         </motion.div>
 
@@ -69,7 +69,7 @@ export default function Hero() {
         {/* Bottom row */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginTop: '3rem', flexWrap: 'wrap', gap: '2rem' }}>
           <motion.p {...fadeUp(0.4)} style={{ maxWidth: 380, color: 'var(--muted)', fontSize: 15, lineHeight: 1.8, fontWeight: 300 }}>
-            Expert civil engineering design, permitting, and project oversight for developers, governments, and builders across Nepal and beyond.
+            Expert civil engineering design, permitting, and project oversight for developers, municipalities, and builders across the United States.
           </motion.p>
 
           <motion.div {...fadeUp(0.5)} style={{ display: 'flex', gap: 12 }}>
@@ -118,10 +118,10 @@ export default function Hero() {
         }}
       >
         {[
-          { num: '200+', label: 'Projects Completed' },
-          { num: '15+', label: 'Years Experience' },
-          { num: '98%', label: 'Permit Approval Rate' },
-          { num: '50+', label: 'Clients Served' },
+          { num: '300+', label: 'Projects Completed' },
+          { num: '12+', label: 'Years Experience' },
+          { num: '97%', label: 'Permit Approval Rate' },
+          { num: '80+', label: 'Clients Served' },
         ].map((s, i) => (
           <div key={i} style={{
             padding: '1.5rem',
